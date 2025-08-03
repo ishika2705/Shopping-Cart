@@ -1,0 +1,47 @@
+.dashboard {
+  text-align: center;
+  padding: 20px;
+}
+
+.logout {
+  margin-bottom: 20px;
+  background-color: #ff6961;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.items-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.item-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 10px;
+  padding: 15px;
+  width: 220px;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.item-card button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.item-card button:hover {
+  opacity: 0.9;
+}
+
+.item-card .remove-btn {
+  background-color: #dc3545;
+  color: white;
+}
